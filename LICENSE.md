@@ -1,4 +1,4 @@
-# 
+# Elite AutoGPT presets. Featuring hybrid-AI-models and voice-assistant — optimized for maximum performance and efficiency.
 
 
 
